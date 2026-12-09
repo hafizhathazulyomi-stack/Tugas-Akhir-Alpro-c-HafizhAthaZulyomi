@@ -10,7 +10,7 @@ jadwal kegiatan/agenda perkuliahan mahasiswa selalu berubah-ubah setiap hari sei
 - Tidak terlihat pembagian beban waktu (berapa jam habis untuk kuliah, tugas, atau kegiatan lain), serta sesi waktu mana yg sangat padat.
 - Kebanyakan agenda penting sering terlewat ataupun tertumpuk di malam hari sehingga mahasiswa selalu begadang dan kurangnya waktu untuk istirahat.
 
-## 3. Bukti Tahap *Empathize* (Catatan Pengamatan & Pengalamman)
+## 3. Bukti Tahap *Empathize* (Catatan Pengamatan & Pengalaman)
 Dari pengalaman dan pengamatan saya, sebagian mahasiswa masih susah dengan managemant waktu antara kuliah, tugas, dan juga organisasi. Saya juga menyadari bahwasanya saya masih kurang dalam membagi waktu apalagi sebagai asli purwakarta, yang dimana saya masih tinggal serumah dengan orang tua sehingga saya harus extra dalam membagi waktu untuk keluarga, kuliah, serta organisasi.
 
 ## 4. Solusi dan Manfaat Program
