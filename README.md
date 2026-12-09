@@ -1,7 +1,7 @@
 # tugas-akhir-alpro
 
 
-## Sistem Aktivitas Harian Mahasiswa
+## Sistem Pencatatan dan Pengelolaan Aktivitas Harian Mahasiswa
 
 Program berbasis terminal bahasa C untuk mencatat jadwal dan aktivitas harian mahasiswa dari pagi hingga malam, menganalisis beban waktu dan distribusi prioritas, mengurutkan jadwal, serta mencari data secara cepat menggunakan *array of struct* dan fungsi-fungsi modular.
 
