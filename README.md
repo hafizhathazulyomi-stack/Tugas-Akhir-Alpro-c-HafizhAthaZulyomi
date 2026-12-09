@@ -7,7 +7,7 @@ Program berbasis terminal bahasa C untuk mencatat jadwal dan aktivitas harian ma
 
 ### 1. Identitas Penyusun
 * **Nama Lengkap:** Hafizh Atha Zulyomi
-* **Kelas:** [Isi Kelas Kamu, misal: MKB-1A]
+* **Kelas:** MKB-1A
 * **Program Studi:** Mekatronika dan Kecerdasan Buatan — UPI Kampus Purwakarta
 * **Mata Kuliah:** Algoritma dan Pemrograman (Bahasa C)
 * **Repositori:** `Tugas-Akhir-Alpro-c-HafizhAthaZulyomi`
