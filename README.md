@@ -46,3 +46,6 @@ Seluruh fungsi diimplementasikan secara modular di dalam berkas `src/main.c`:
 * **Perintah Kompilasi:**
   ```bash
   gcc src/main.c -Wall -Wextra -o main
+
+## Link Video Presentasi
+https://www.instagram.com/reel/DgtEJKmSJFh/?hvrq=MXQ1aGl5N3VobWQ0Yg==
